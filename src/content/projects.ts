@@ -15,11 +15,11 @@ const projects: Project[] = [
     devLink: "https://github.com/shpe-uf/SHPE-UF-Mobile-Swift",
   },
   {
-    title: "BinGenius - Smart Waste Classifier",
-    description: "Smart waste sorting system using computer vision and machine learning. Built for SHPE TANK 2025 with real-time classification on Raspberry Pi 5, achieving 87% accuracy with ResNet50 model.",
-    tags: ["Python", "TensorFlow", "OpenCV", "Raspberry Pi", "FastAPI"],
+    title: "EcoTradeBin - IoT Recycling & Trading System",
+    description: "Innovative IoT system that gamifies waste management by connecting smart recycling bins with simulated stock market trading. Uses ESP32, AWS (IoT Core, Lambda, SageMaker), and AI sentiment analysis to reward consistent recycling behavior with virtual portfolio growth.",
+    tags: ["IoT", "AWS", "Node.js", "Next.js", "TypeScript", "AI", "ESP32"],
     liveLink: "",
-    devLink: "https://github.com/FloorMatt89/SHPE_TANK_BINGENIUS",
+    devLink: "https://github.com/FloorMatt89/FC_IOT-Project",
   },
   {
     title: "Hospital Readmission Predictor",
