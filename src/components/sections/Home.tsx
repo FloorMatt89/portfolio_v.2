@@ -27,7 +27,7 @@ export default function Home() {
     <div className="space-y-6">
       <h1 className="text-purple-blue text-2xl md:text-3xl">Hello there fellow traveler</h1>
       <p className="text-lg text-gray-white">
-        Big on BIG DATA and mobile development
+        Big on BIG DATA and Software Engineering
       </p>
       <div className="flex gap-4 flex-wrap">
         {socials.map((social) => (
